@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="সুনার আলো — ইসলামী ই-বুকের আপনার বিশ্বস্ত পাঠাগার" />
+  <title>সুনার আলো | ইসলামী ই-বুকের পাঠাগার</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div>☪︎ ইসলামী জ্ঞান ছড়িয়ে দিন, আলোকিত সমাজ গড়ুন</div>
+      <div class="top-links">
+        <a href="#">যোগাযোগ করুন</a>
+        <a href="#">সাহায্য কেন্দ্র</a>
+        <a href="#" aria-label="Facebook">f</a>
+        <a href="#" aria-label="YouTube">▶</a>
+        <a href="#" aria-label="Telegram">➤</a>
+        <a href="#" aria-label="WhatsApp">◉</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="#">
+        <div class="brand-mark">☪</div>
+        <div>
+          <div class="brand-name">সুনার আলো</div>
+          <div class="brand-tagline">ইসলামী ই-বুকের আপনার বিশ্বস্ত পাঠাগার</div>
+        </div>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="মেনু খুলুন">☰</button>
+
+      <nav id="mainNav">
+        <a class="active" href="#">হোম</a>
+        <a href="#books">বইসমূহ</a>
+        <a href="#categories">ক্যাটাগরি <span>⌄</span></a>
+        <a href="#translations">অনুবাদক</a>
+        <a href="#new">নতুন প্রকাশনা</a>
+        <a href="#library">আমার লাইব্রেরি</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="searchOpen" aria-label="সার্চ">⌕</button>
+        <button class="cart-btn" id="cartBtn" aria-label="কার্ট">🛒 <b id="cartCount">0</b></button>
+        <a class="btn btn-outline" href="#">লগইন</a>
+        <a class="btn btn-primary" href="#">রেজিস্টার করুন</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="search-panel" id="searchPanel">
+    <div class="container search-panel-inner">
+      <input id="siteSearch" type="search" placeholder="বই, অনুবাদ বা বিষয় দিয়ে খুঁজুন..." />
+      <button class="btn btn-primary" id="searchBtn">খুঁজুন</button>
+    </div>
+  </div>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <div class="eyebrow">ইসলামী ই-বুকের</div>
+          <h1>আপনার বিশ্বস্ত<br><span>পাঠাগার</span></h1>
+          <p>কুরআন, হাদিস, আকীদা, ফিকহ, সীরাত ও ইসলামী জ্ঞানভিত্তিক নির্বাচিত ই-বুক সংগ্রহ করুন, পড়ুন এবং শেয়ার করুন।</p>
+
+          <div class="hero-search">
+            <input id="heroSearch" type="text" placeholder="বই, অনুবাদ বা বিষয় দিয়ে খুঁজুন..." />
+            <button id="heroSearchBtn">খুঁজুন</button>
+          </div>
+
+          <div class="trust-row">
+            <span>⇩ সহজ ডাউনলোড</span>
+            <span>▣ নিরাপদ পেমেন্ট</span>
+            <span>◉ আজীবন অ্যাক্সেস</span>
+            <span>♕ সেরা ইসলামী কনটেন্ট</span>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-label="ইসলামী বই ও লণ্ঠনের অলংকরণ">
+          <div class="arch">
+            <div class="arabic-art">نور العلم</div>
+            <div class="arch-sub">সুনার আলো</div>
+          </div>
+          <div class="lantern">
+            <div class="lantern-top"></div>
+            <div class="lantern-body">✦</div>
+            <div class="lantern-base"></div>
+          </div>
+          <div class="open-book">
+            <div class="page left-page"></div>
+            <div class="page right-page"></div>
+            <div class="book-spine"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section">
+      <div class="container layout-grid">
+        <aside class="sidebar" id="categories">
+          <div class="card category-card">
+            <h3>বিষয়ভিত্তিক ক্যাটাগরি</h3>
+            <a href="#">▣ <span>কুরআন ও তাফসীর</span><b>12</b></a>
+            <a href="#">✥ <span>হাদিস</span><b>18</b></a>
+            <a href="#">✧ <span>আকীদা</span><b>15</b></a>
+            <a href="#">◈ <span>ফিকহ</span><b>20</b></a>
+            <a href="#">⌂ <span>সীরাত</span><b>14</b></a>
+            <a href="#">◫ <span>ইসলামিক ইতিহাস</span><b>10</b></a>
+            <a href="#">☊ <span>দাওয়াহ ও তাবলীগ</span><b>11</b></a>
+            <a href="#">▤ <span>শিশু-কিশোর</span><b>9</b></a>
+            <button class="all-categories">সব ক্যাটাগরি দেখুন</button>
+          </div>
+        </aside>
+
+        <section class="books-area" id="books">
+          <div class="section-heading">
+            <h2>জনপ্রিয় বইসমূহ</h2>
+            <a href="#">সব দেখুন →</a>
+          </div>
+
+          <div class="book-grid">
+            <article class="book-card" data-title="সোনালী পাতা">
+              <div class="book-cover cover-gold">
+                <div class="cover-tree">♧</div>
+                <strong>সোনালী পাতা</strong>
+                <small>ইসলামী জ্ঞান ও শিক্ষা</small>
+              </div>
+              <div class="book-info">
+                <h3>সোনালী পাতা</h3>
+                <p class="author">অনুবাদক<br><b>আব্দুররহমান হাদী মুঃ ইবতুস</b></p>
+                <p>অনুবাদের নানা ব্যাখ্যা, ইসলামী শিক্ষার আলোকে সুন্দরভাবে উপস্থাপিত।</p>
+                <div class="price">৳ ১৫০</div>
+                <div class="card-actions">
+                  <button class="btn btn-outline">বইটি দেখুন</button>
+                  <button class="btn buy-btn" data-book="সোনালী পাতা">🛒 কিনুন</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="book-card" data-title="তাওহীদ সংরক্ষণ">
+              <div class="book-cover cover-dark">
+                <div class="cover-lamp">☼</div>
+                <strong>তাওহীদ<br>সংরক্ষণ</strong>
+                <small>বিশুদ্ধ আকীদার আলোচনায়</small>
+              </div>
+              <div class="book-info">
+                <h3>তাওহীদ সংরক্ষণ</h3>
+                <p class="author">অনুবাদক<br><b>আব্দুররহমান হাদী মুঃ ইবতুস</b></p>
+                <p>তাওহীদের গুরুত্ব, শিরক ও বিদআত থেকে মুক্তির উপায় এবং বিশুদ্ধ বিশ্বাসের আলোচনা।</p>
+                <div class="price">৳ ১৫০</div>
+                <div class="card-actions">
+                  <button class="btn btn-outline">বইটি দেখুন</button>
+                  <button class="btn buy-btn" data-book="তাওহীদ সংরক্ষণ">🛒 কিনুন</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="features card">
+            <div><span>⇩</span><b>সহজ ও দ্রুত ডাউনলোড</b><small>এক ক্লিকেই আপনার বই</small></div>
+            <div><span>▣</span><b>নিরাপদ পেমেন্ট গেটওয়ে</b><small>১০০% নিরাপদ লেনদেন</small></div>
+            <div><span>▣</span><b>আজীবন অ্যাক্সেস</b><small>যে কোনো সময়, যে কোনো ডিভাইসে</small></div>
+            <div><span>▧</span><b>পাঠকের ব্যক্তিগত লাইব্রেরি</b><small>কেনা সব বই এক জায়গায়</small></div>
+            <div><span>⚙</span><b>নিয়মিত নতুন বই</b><small>নতুন জ্ঞান, নতুন দিগন্ত</small></div>
+          </div>
+
+          <div class="stats">
+            <div><span>▣</span><b>2+</b><small>মোট বই</small></div>
+            <div><span>●</span><b>100+</b><small>সন্তুষ্ট পাঠক</small></div>
+            <div><span>⇩</span><b>500+</b><small>মোট ডাউনলোড</small></div>
+            <div><span>★</span><b>4.8/5</b><small>পড়া রেটিং</small></div>
+            <div><span>♜</span><b>100%</b><small>বিশ্বস্ত সেবা</small></div>
+          </div>
+        </section>
+
+        <aside class="translator card" id="translations">
+          <div class="pen-icon">✎</div>
+          <h3>অনুবাদক পরিচিতি</h3>
+          <div class="translator-avatar">✎</div>
+          <h4>আব্দুররহমান হাদী মুঃ ইবতুস</h4>
+          <p>ইসলামী জ্ঞানকে সহজ ও সাবলীল ভাষায় মানুষের কাছে পৌঁছে দেওয়াই তাঁর লক্ষ্য।</p>
+          <button class="btn btn-outline">সব বই দেখুন</button>
+        </aside>
+      </div>
+    </section>
+
+    <section class="extra-section" id="new">
+      <div class="container">
+        <div class="mini-section">
+          <span>নতুন প্রকাশনা</span>
+          <h2>জ্ঞান অর্জনের যাত্রা শুরু হোক</h2>
+          <p>বিশুদ্ধ ও উপকারী ইসলামী জ্ঞান সহজে পড়ুন এবং নিজের ব্যক্তিগত লাইব্রেরি গড়ে তুলুন।</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="library">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand-name">সুনার আলো</div>
+        <p>ইসলামী ই-বুকের আপনার বিশ্বস্ত পাঠাগার।</p>
+      </div>
+      <div><h4>দ্রুত লিংক</h4><a href="#">হোম</a><a href="#books">বইসমূহ</a><a href="#categories">ক্যাটাগরি</a></div>
+      <div><h4>সহায়তা</h4><a href="#">সাহায্য কেন্দ্র</a><a href="#">যোগাযোগ</a><a href="#">গোপনীয়তা</a></div>
+      <div><h4>আমাদের সাথে থাকুন</h4><p>নতুন বই ও আপডেট পেতে যুক্ত থাকুন।</p></div>
+    </div>
+    <div class="copyright">© 2026 সুনার আলো — সর্বস্বত্ব সংরক্ষিত</div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
